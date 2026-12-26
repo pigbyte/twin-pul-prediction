@@ -1,0 +1,4 @@
+# Existing Windows environment, CPython 3.14.2 (CPU). No installation by the runner.
+-r PUL-GitHub/requirements.txt
+matplotlib==3.10.8
+pillow==12.1.1

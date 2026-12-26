@@ -1,0 +1,13 @@
+{
+  "labels": ["alginate","arabinan","beta-glucan","cellobiose","chitin","fructan","galactomannan","glycosaminoglycan","host glycan","human milk oligosaccharide","pectin","starch","xylan"],
+  "s1_counts": [17,12,27,12,16,19,10,15,21,17,47,36,40],
+  "external": ["alginate","arabinan","beta-glucan","human milk oligosaccharide","pectin","xylan"],
+  "folds": 5, "seed": 20261101, "bootstrap": 2000, "permutations": 10000,
+  "max_aa": 1020, "C": 1.0, "lr_seed": 42, "max_iter": 1000, "min_positive": 5,
+  "grid": [0.001,0.01,0.1,1,10,100], "coverage": [0.8,0.9], "tie": 1e-10,
+  "models": {
+    "35m":["facebook/esm2_t12_35M_UR50D",12,480,7],
+    "150m":["facebook/esm2_t30_150M_UR50D",30,640,15],
+    "t5":["Rostlab/prot_t5_base_mt_uniref50",12,768,8]
+  }
+}
